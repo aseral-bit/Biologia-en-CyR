@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "Ailanthus altissima",
+    "imagenes": [
+      "img/ailantus1.jpg",
+      "img/ailantus2.jpg",
+      "img/ailantus3.jpg",
+      "img/ailantus4.jpg"
+    ]
+  },
+  {
+    "nombre": "Ficus carica",
+    "imagenes": [
+      "img/ficus1.jpg",
+      "img/ficus2.jpg",
+      "img/ficus3.jpg",
+      "img/ficus4.jpg"
+    ]
+  },
+  {
+    "nombre": "Hedera helix",
+    "imagenes": [
+      "img/hedera1.jpg",
+      "img/hedera2.jpg",
+      "img/hedera3.jpg",
+      "img/hedera4.jpg"
+    ]
+  },
+  {
+    "nombre": "Rubus ulmifolius",
+    "imagenes": [
+      "img/rubus1.jpg",
+      "img/rubus2.jpg",
+      "img/rubus3.jpg",
+      "img/rubus4.jpg"
+    ]
+  }
+]
